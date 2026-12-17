@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spatiall Studio SDK – position check</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <script type="module" crossorigin src="./assets/index-CvK3FtpH.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CVz3uXFw.css">
+</head>
+<body>
+  <form id="bar">
+    <label>API key <input id="apiKey" type="password" autocomplete="off" required></label>
+    <button>Start viewer</button>
+    <label><input id="aerial" type="checkbox" checked> Aerial photo</label>
+    <span id="status" role="status">Enter a Spatiall API key to start. It is only kept in this browser tab.</span>
+    <span id="version"></span>
+  </form>
+  <main>
+    <div id="map">
+      <div id="legend">
+        <div><i class="dot recording"></i>Recording point (<code>fetchPhotoLocations</code>)</div>
+        <div><i class="dot clicked"></i>Clicked recording</div>
+        <div><i class="dot camera"></i>Camera position (<code>NAVIGATION_CHANGED</code>)</div>
+        <div id="result">Click a recording point to measure the shift.</div>
+      </div>
+    </div>
+    <div id="viewer"></div>
+  </main>
+  <pre id="log" aria-label="Event log"></pre>
+</body>
+</html>
