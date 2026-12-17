@@ -1,0 +1,23 @@
+html, body { margin: 0; height: 100%; }
+body { display: grid; grid-template-rows: auto minmax(0, 1fr) 170px; font: 14px system-ui, sans-serif; color: #222; }
+
+#bar { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; padding: 8px 12px; background: #f3f3f3; border-bottom: 1px solid #ccc; }
+#apiKey { width: 240px; }
+#version { margin-left: auto; color: #555; }
+
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 0; }
+#map, #viewer { position: relative; min-height: 0; overflow: hidden; }
+#viewer { background: #222; }
+
+#legend { position: absolute; bottom: 8px; left: 8px; z-index: 5; padding: 8px 10px; line-height: 1.5; background: #fffe; border-radius: 4px; }
+#result { margin-top: 4px; padding-top: 4px; border-top: 1px solid #ccc; font-weight: 600; }
+.dot { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 50%; }
+.dot.recording { background: #1e88e5; }
+.dot.clicked { background: #fdd835; outline: 1px solid #333; }
+.dot.camera { background: #e53935; }
+
+#log { margin: 0; padding: 8px 12px; overflow: auto; background: #111; color: #cfc; font: 12px/1.5 ui-monospace, monospace; white-space: pre-wrap; }
+
+@media (max-width: 800px) {
+  main { grid-template-columns: none; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); }
+}
